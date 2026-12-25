@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS — Ask Your HR &amp; IT Agent Today</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="nexus.css" />
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. STICKY GLASSMORPHIC NAVBAR
+       ======================================================================== -->
+  <header class="navbar-wrap" id="navbarWrap">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </span>
+          NEXUS
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#live-agent">Live Agent</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#deploy">Deploy</a></li>
+        </ul>
+
+        <a href="#live-agent" class="btn btn-primary">Launch Agent</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ======================================================================
+         2. HERO SECTION
+         ====================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal is-visible">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Enterprise Workplace Intelligence
+          </div>
+          <h1 class="hero-title">
+            Ask Your HR &amp; IT<br />Agent <em>Today.</em>
+          </h1>
+          <p class="hero-subtitle">
+            One refined, zero-trust workspace assistant for your entire organization. Get grounded policy answers with inline citations, live employee leave and asset lookups via MCP, and instant IT ticket creation—by text or voice.
+          </p>
+          <div class="hero-actions">
+            <a href="#live-agent" class="btn btn-primary">
+              Try the Agent
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-secondary">Explore Architecture</a>
+          </div>
+          <div class="hero-meta">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              Guardrail Verified
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+              100% Cited Answers
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+              </svg>
+              Voice &amp; Text Ready
+            </span>
+          </div>
+        </div>
+
+        <!-- Floating Live Response Mockup Card -->
+        <div class="preview-card reveal is-visible reveal-delay-2" aria-label="Example Agent Response">
+          <div class="preview-header">
+            <div class="preview-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d4af72" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+              NEXUS Concierge
+            </div>
+            <span class="status-pill">MCP Connected</span>
+          </div>
+
+          <div class="preview-query">
+            How many annual leave days can I carry over, and what is my current balance?
+          </div>
+
+          <div class="preview-response">
+            You may carry over up to <strong>5 unused annual leave days</strong> into the next calendar year, which must be used by <strong>March 31</strong>. Based on your live record (<strong>E102</strong>), you currently have <strong>18.5 annual days</strong> and <strong>7 sick days</strong> remaining.
+            <div class="citation-row">
+              <span class="badge badge-gold">HR Policy Handbook §4.2</span>
+              <span class="badge badge-indigo">MCP: Leave DB</span>
+              <span class="badge badge-emerald">Guardrail: Allowed</span>
+            </div>
+          </div>
+
+          <div class="preview-footer">
+            <span>Response grounded in 2 sources</span>
+            <span>PII Redacted · 0.6s</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. CAPABILITIES / PILLARS GRID
+         ====================================================================== -->
+    <section id="capabilities">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Core Capabilities</span>
+          <h2 class="section-title">Designed for precision across People &amp; IT</h2>
+          <p class="section-desc">
+            Move beyond generic chatbots. Every response is strictly grounded in your internal policy documents, live database records, and enforceable safety policies.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="glass-card reveal reveal-delay-1">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                <line x1="9" y1="8" x2="16" y2="8"/>
+                <line x1="9" y1="12" x2="14" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Policy RAG with Citations</h3>
+            <p class="card-text">
+              Vector-indexed employee handbooks, compliance manuals, and IT SOPs deliver verifiable answers with inline document and section citations—never hallucinated guesses.
+            </p>
+            <span class="card-tag">pgvector · Heading-Aware Chunking</span>
+          </article>
+
+          <article class="glass-card reveal reveal-delay-2">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Live MCP Lookups</h3>
+            <p class="card-text">
+              Connect securely to PostgreSQL via the Model Context Protocol to retrieve real-time leave balances, directory profiles, and assigned IT hardware for each employee.
+            </p>
+            <span class="card-tag">FastMCP · Parameterized Queries</span>
+          </article>
+
+          <article class="glass-card reveal reveal-delay-3">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <line x1="7" y1="9" x2="17" y2="9"/>
+                <line x1="7" y1="13" x2="12" y2="13"/>
+                <circle cx="16" cy="14" r="2"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Automated IT Ticketing</h3>
+            <p class="card-text">
+              Turn plain-English hardware requests, VPN lockouts, or access escalations directly into structured helpdesk tickets with instant confirmation IDs and smart routing.
+            </p>
+            <span class="card-tag">Instant Escalation · Live Confirmation</span>
+          </article>
+
+          <article class="glass-card reveal reveal-delay-4">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Input Guardrails &amp; Voice Support</h3>
+            <p class="card-text">
+              Multi-layer prompt-injection defense, topic scope enforcement, and automatic PII/secret redaction protect every exchange—across both typed chat and hands-free voice.
+            </p>
+            <span class="card-tag">Zero-Trust · STT + TTS Pipeline</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. HOW IT WORKS (3-STEP WORKFLOW)
+         ====================================================================== -->
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Architecture Flow</span>
+          <h2 class="section-title">How every question is resolved</h2>
+          <p class="section-desc">
+            A deterministic orchestration pipeline ensures speed, accuracy, and compliance from the first syllable to the final action.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal reveal-delay-1">
+            <span class="step-number">01</span>
+            <h3 class="step-title">Ask via Text or Voice</h3>
+            <p class="step-text">
+              Employees submit questions naturally through the web interface or speak hands-free. Audio is transcribed cleanly and routed through the exact same safety pipeline.
+            </p>
+          </div>
+
+          <div class="step-card reveal reveal-delay-2">
+            <span class="step-number">02</span>
+            <h3 class="step-title">Guardrails, RAG &amp; MCP Orchestration</h3>
+            <p class="step-text">
+              Input guardrails screen for prompt injections and out-of-scope requests. Valid queries invoke LangGraph tool-calling across policy vectors and live MCP Postgres servers.
+            </p>
+          </div>
+
+          <div class="step-card reveal reveal-delay-3">
+            <span class="step-number">03</span>
+            <h3 class="step-title">Cited Answer or Action Executed</h3>
+            <p class="step-text">
+              Outputs pass through PII/secret redaction before delivery—returning verifiable handbook citations, live employee records, or confirmed IT helpdesk ticket IDs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. INTERACTIVE LIVE AGENT SANDBOX
+         ====================================================================== -->
+    <section id="live-agent">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Interactive Preview</span>
+          <h2 class="section-title">Ask HR &amp; IT Agent Today</h2>
+          <p class="section-desc">
+            Experience the concierge live. Select a curated prompt below, type your own question, or tap the microphone to speak.
+          </p>
+        </div>
+
+        <div class="sandbox-shell reveal">
+          <div class="sandbox-topbar">
+            <div class="sandbox-identity">
+              <div class="sandbox-avatar" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                  <path d="M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <div>
+                <h3>NEXUS Live Sandbox</h3>
+                <p>Simulated preview · Ready to connect to FastAPI <code>/chat</code> &amp; <code>/voice</code></p>
+              </div>
+            </div>
+
+            <div class="sandbox-controls">
+              <span class="status-pill">Guardrails Active</span>
+              <button class="sandbox-clear" id="clearChatBtn" type="button">Reset Chat</button>
+            </div>
+          </div>
+
+          <div class="sandbox-pills" aria-label="Sample prompts">
+            <button class="pill-btn" type="button" data-prompt="What's my remaining leave balance?">What's my remaining leave balance?</button>
+            <button class="pill-btn" type="button" data-prompt="Request a new laptop charger">Request a new laptop charger</button>
+            <button class="pill-btn" type="button" data-prompt="What is the WFH reimbursement policy?">What is the WFH reimbursement policy?</button>
+            <button class="pill-btn" type="button" data-prompt="Show my assigned IT assets">Show my assigned IT assets</button>
+          </div>
+
+          <div class="chat-stream" id="chatStream" role="log" aria-live="polite">
+            <div class="msg msg-agent">
+              <div class="msg-bubble">
+                Welcome to <strong>NEXUS</strong>. I am your HR and IT helpdesk concierge. Ask me about company policies, your live leave balance, assigned hardware, or open an IT support ticket.
+              </div>
+              <div class="msg-meta">
+                <span class="badge badge-emerald">Ready</span>
+                <span>Employee context: E102 (Demo)</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="sandbox-input-bar" id="chatForm">
+            <button class="icon-btn" id="voiceBtn" type="button" title="Ask with voice" aria-label="Ask with voice">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+            </button>
+            <input
+              type="text"
+              class="sandbox-input"
+              id="chatInput"
+              placeholder="Ask about leave, VPN, policies, or open an IT ticket…"
+              autocomplete="off"
+              aria-label="Message NEXUS Agent"
+            />
+            <button class="icon-btn send-btn" type="submit" title="Send message" aria-label="Send message">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+          <div class="voice-hint" id="voiceStatus">Voice input supported via Web Speech API where available.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. TRUST & ENTERPRISE SECURITY BAR
+         ====================================================================== -->
+    <section id="security">
+      <div class="container">
+        <div class="security-bar reveal">
+          <div class="sec-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <h4>Zero-Trust Guardrails</h4>
+            <p>Heuristic and semantic classifiers block prompt injections and out-of-scope requests before tool execution.</p>
+          </div>
+
+          <div class="sec-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <h4>Grounded Citations Only</h4>
+            <p>Every policy claim maps back to indexed handbook sections with transparent source badges.</p>
+          </div>
+
+          <div class="sec-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+              <line x1="6" y1="6" x2="6.01" y2="6"/>
+              <line x1="6" y1="18" x2="6.01" y2="18"/>
+            </svg>
+            <h4>MCP-Native Integration</h4>
+            <p>Standardized Model Context Protocol tools keep database access parameterized, auditable, and isolated.</p>
+          </div>
+
+          <div class="sec-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+            </svg>
+            <h4>FastAPI Ready</h4>
+            <p>Clean REST architecture prepared to plug directly into your Python, LangGraph, and PostgreSQL backend.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. CTA & DEPLOY FOOTER
+         ====================================================================== -->
+    <section id="deploy" style="padding-top: 20px;">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="section-kicker">Production Deployment</span>
+          <h2>Ready to Upgrade &amp; Deploy?</h2>
+          <p>
+            Swap the simulated sandbox handler with your live FastAPI endpoint, containerize with Docker Compose, and launch a refined workplace agent for your team.
+          </p>
+          <div class="hero-actions" style="justify-content: center; margin-bottom: 0;">
+            <a href="#live-agent" class="btn btn-primary">Launch Live Sandbox</a>
+            <a href="#how-it-works" class="btn btn-secondary">Review Architecture</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="brand" style="font-size: 0.85rem;">
+        <span class="brand-mark" style="width: 24px; height: 24px; border-radius: 7px;" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        NEXUS Workplace AI
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#how-it-works">Architecture</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#live-agent">Docs &amp; API</a></li>
+        <li><a href="mailto:hello@nexus-helpdesk.example">Contact</a></li>
+      </ul>
+
+      <div>© 2026 NEXUS HR/IT Concierge. Built for enterprise deployment.</div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       INTERACTIVE JAVASCRIPT (Scroll Reveal, Navbar, Chat Sandbox & Voice)
+       ======================================================================== -->
+  <script src="nexus.js"></script>
+</body>
+</html>

@@ -1,16 +1,33 @@
 """FastAPI endpoints for text and voice helpdesk requests."""
 
 import base64
+import os
 import traceback
 from pathlib import Path
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from app.agent import run_agent
 from app.voice import synthesize, transcribe
 
 app = FastAPI(title="HR IT Helpdesk Agent")
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv(
+        "NEXUS_ALLOWED_ORIGINS",
+        "http://localhost:8501,http://127.0.0.1:8501",
+    ).split(",")
+    if origin.strip()
+]
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=allowed_origins,
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type"],
+)
 
 
 class ChatRequest(BaseModel):
